@@ -6,3 +6,11 @@ DerivedData/
 *.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
 .claude/
 .aider*
+
+# Android / Gradle
+.gradle/
+**/local.properties
+**/.idea/
+**/captures/
+*.apk
+*.aab

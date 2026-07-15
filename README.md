@@ -82,3 +82,27 @@ testables build ios
 - **Bundle ID:** `com.steelman.app`
 - **Testables path:** `testables/`
 - **PAT key:** `github_pat_for_steelman_testables`
+
+---
+
+## Android app
+
+The native Kotlin/Jetpack Compose port lives in `android/` and keeps the same core loop:
+
+- Full-screen vertical Discover feed with listen-to-unlock progression
+- Alternating-side deck rule (A → B → A, never the same side twice for a prompt)
+- Android Text-to-Speech playback with pause and skip-back
+- Question browsing, search, category filters, and question creation
+- Text answers plus offline-preferred Android speech recognition
+- OpenRouter lean/profanity analysis with an on-device heuristic fallback
+- OpenRouter tokens encrypted using Android Keystore
+- JSON local persistence for questions, answers, and feed progress
+
+Build and test on Windows:
+
+```powershell
+cd android
+.\gradlew.bat test assembleDebug
+```
+
+The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
